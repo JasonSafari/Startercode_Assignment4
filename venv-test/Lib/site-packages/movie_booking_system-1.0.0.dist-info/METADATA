@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: movie-booking-system
+Version: 1.0.0
+Summary: Movie ticket booking system with age, quantity and seat-availability business rules
+Author: Student Name
+License-Expression: MIT
+Keywords: movie,booking,tickets,assignment
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Classifier: Intended Audience :: Education
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
+
+# Movie Ticket Booking System
+Starter repository for CSCN73010 Assignment 3.
